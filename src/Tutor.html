@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;0,900;1,400&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline": "#72796e",
+                    "surface-tint": "#3b6934",
+                    "inverse-primary": "#a1d494",
+                    "tertiary": "#685e3e",
+                    "on-error-container": "#93000a",
+                    "surface-container": "#eeeeec",
+                    "error": "#ba1a1a",
+                    "tertiary-container": "#b7aa86",
+                    "on-secondary-fixed-variant": "#5c4300",
+                    "on-secondary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "primary-fixed": "#bcf0ae",
+                    "on-tertiary-container": "#483f22",
+                    "surface-dim": "#dadad8",
+                    "surface-container-low": "#f4f4f2",
+                    "on-surface": "#1a1c1b",
+                    "primary-container": "#2d5a27",
+                    "on-secondary-container": "#715300",
+                    "on-primary-fixed-variant": "#23501e",
+                    "tertiary-fixed": "#f0e2ba",
+                    "surface-variant": "#e2e3e1",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed": "#261a00",
+                    "on-primary-fixed": "#002201",
+                    "surface-bright": "#f9f9f7",
+                    "on-surface-variant": "#42493e",
+                    "inverse-on-surface": "#f1f1ef",
+                    "surface": "#f9f9f7",
+                    "secondary": "#795900",
+                    "surface-container-high": "#e8e8e6",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed-dim": "#d4c69f",
+                    "on-background": "#1a1c1b",
+                    "primary-fixed-dim": "#a1d494",
+                    "primary": "#154212",
+                    "outline-variant": "#c2c9bb",
+                    "on-primary": "#ffffff",
+                    "secondary-container": "#ffc641",
+                    "secondary-fixed-dim": "#f6be39",
+                    "inverse-surface": "#2f3130",
+                    "background": "#f9f9f7",
+                    "on-tertiary-fixed": "#221b03",
+                    "on-primary-container": "#9dd090",
+                    "on-tertiary-fixed-variant": "#4f4629",
+                    "surface-container-highest": "#e2e3e1",
+                    "secondary-fixed": "#ffdfa0",
+                    "on-tertiary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .pattern-bg {
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M50 0L61.23 38.77L100 50L61.23 61.23L50 100L38.77 61.23L0 50L38.77 38.77Z' fill='%23c2c9bb' fill-opacity='0.1'/%3E%3C/svg%3E");
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<script>
+  function toggleCorrection(lang, btn) {
+    const arabicDiv = document.getElementById('correction-arabic');
+    const englishDiv = document.getElementById('correction-english');
+    const buttons = btn.parentElement.querySelectorAll('.correction-toggle-btn');
+    
+    buttons.forEach(b => {
+      b.classList.remove('bg-primary', 'text-white');
+      b.classList.add('text-outline');
+    });
+    
+    btn.classList.add('bg-primary', 'text-white');
+    btn.classList.remove('text-outline');
+
+    if (lang === 'arabic') {
+      arabicDiv.classList.remove('hidden');
+      englishDiv.classList.add('hidden');
+    } else {
+      arabicDiv.classList.add('hidden');
+      englishDiv.classList.remove('hidden');
+    }
+  }
+</script></head>
+<body class="bg-surface font-body text-on-surface min-h-screen pb-32 pattern-bg">
+<!-- TopAppBar -->
+<header class="flex items-center justify-between px-6 py-4 w-full sticky top-0 z-50 bg-[#f9f9f7]/80 backdrop-blur-xl shadow-[0_8px_32px_0_rgba(26,28,27,0.04)]">
+<button class="p-2 text-primary hover:bg-surface-container-low transition-colors duration-300 rounded-full active:scale-95">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="font-headline font-bold text-2xl text-primary tracking-tight">Digital Sanctuary</h1>
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-high border-2 border-primary/10">
+<img alt="Learner Profile" class="w-full h-full object-cover" data-alt="Close-up portrait of a young man with a peaceful expression, warm lighting, natural skin tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADkZkFENg7CuQa7ACR0d-TMgcrCZvVzLCW7F0BQ78sWIwDN9uGTROl_2v_Fp2E_bZoVaTnCCfDKU601opLE7idnNgNgDXbOTLX3B67SISGS5TvRSPp5j56MOEu1mB486a59t_rfOCaQyS2iFD7zPlhfupr8PHHFAJsa5Hd_iUPQuG6qRTRjlQgIwSoaTsfEXg64wvnq9WNGhpX-9QoUzzQUBKOg0ZmqLgH1vUrvb9PmwTV8bLJMCoWxbbt87qCwqO58P0xK7G6Xos"/>
+</div>
+</header>
+<main class="max-w-4xl mx-auto px-6 pt-8 space-y-12">
+<!-- Header & Breadcrumb -->
+<section class="space-y-2">
+<p class="font-label text-[11px] font-medium tracking-[0.15em] uppercase text-outline">Maqamat Masterclass • Level 4</p>
+<h2 class="font-headline text-4xl md:text-5xl font-bold text-primary tracking-tight">Adhan Al-Fajr</h2>
+</section>
+<!-- Player & Waveform Section -->
+<section class="bg-surface-container-lowest rounded-[40px] p-8 shadow-[0_4px_24px_rgba(0,0,0,0.02)] relative overflow-hidden">
+<!-- Decorative Pattern Whisper -->
+<div class="absolute -right-10 -top-10 opacity-10 rotate-12">
+<span class="material-symbols-outlined text-[160px]" data-icon="mosque">mosque</span>
+</div>
+<div class="relative z-10 space-y-6">
+<div class="flex items-center justify-between">
+<span class="text-outline text-sm font-medium">Reference Audio • Sheikh Mustafa Ismail</span>
+<span class="bg-secondary-fixed text-on-secondary-fixed px-3 py-1 rounded-full text-xs font-bold tracking-wide">RAST</span>
+</div>
+<!-- Visual Waveform Simulation -->
+<div class="flex items-end justify-center gap-1 h-24 px-4">
+<div class="w-1.5 h-1/3 bg-primary/20 rounded-full"></div>
+<div class="w-1.5 h-1/2 bg-primary/20 rounded-full"></div>
+<div class="w-1.5 h-2/3 bg-primary/40 rounded-full"></div>
+<div class="w-1.5 h-full bg-primary rounded-full"></div>
+<div class="w-1.5 h-4/5 bg-primary rounded-full"></div>
+<div class="w-1.5 h-3/5 bg-primary rounded-full"></div>
+<div class="w-1.5 h-4/5 bg-primary rounded-full"></div>
+<div class="w-1.5 h-full bg-primary rounded-full"></div>
+<div class="w-1.5 h-2/3 bg-primary/40 rounded-full"></div>
+<div class="w-1.5 h-1/2 bg-primary/20 rounded-full"></div>
+<div class="w-1.5 h-1/3 bg-primary/10 rounded-full"></div>
+<div class="w-1.5 h-1/2 bg-primary/20 rounded-full"></div>
+<div class="w-1.5 h-2/3 bg-primary/40 rounded-full"></div>
+<div class="w-1.5 h-full bg-primary rounded-full"></div>
+<div class="w-1.5 h-4/5 bg-primary rounded-full"></div>
+<div class="w-1.5 h-3/5 bg-primary/40 rounded-full"></div>
+</div>
+<div class="flex items-center gap-6 justify-center">
+<button class="text-primary hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl" data-icon="replay_10">replay_10</span>
+</button>
+<button class="w-16 h-16 rounded-full bg-primary flex items-center justify-center text-white shadow-lg active:scale-95 transition-all">
+<span class="material-symbols-outlined text-4xl" data-icon="play_arrow" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+<button class="text-primary hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl" data-icon="forward_10">forward_10</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Transcription Section -->
+<section class="text-center space-y-6 py-8">
+<h3 class="font-headline text-5xl md:text-7xl leading-relaxed text-primary" dir="rtl">حَيَّ عَلَى الصَّلَاةِ</h3>
+<div class="space-y-1">
+<p class="font-body text-xl text-on-surface font-medium italic">Hayya 'alas-salah</p>
+<p class="font-label text-sm text-outline tracking-wider uppercase">"Come to prayer"</p>
+</div>
+</section>
+<!-- Interaction & Feedback Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Record Panel -->
+<div class="md:col-span-7 bg-surface-container-low rounded-[32px] p-8 flex flex-col items-center justify-center space-y-8 min-h-[340px]">
+<p class="font-label text-xs tracking-widest text-outline uppercase font-semibold">Tutor Mode: Listen &amp; Repeat</p>
+<div class="relative">
+<div class="absolute inset-0 bg-primary/5 rounded-full scale-150 blur-xl animate-pulse"></div>
+<button class="relative w-28 h-28 rounded-full bg-white border-8 border-surface-container-high flex items-center justify-center text-error shadow-xl hover:shadow-2xl transition-all active:scale-90 z-10">
+<span class="material-symbols-outlined text-5xl" data-icon="mic" style="font-variation-settings: 'FILL' 1;">mic</span>
+</button>
+</div>
+<div class="text-center">
+<p class="font-body text-primary font-bold text-lg">Tap to start recording</p>
+<p class="font-body text-outline text-sm">Aim for a smooth flow in Rast</p>
+</div>
+</div>
+<!-- Feedback Panel -->
+<div class="md:col-span-5 flex flex-col gap-6">
+<!-- Accuracy Score -->
+<div class="bg-secondary-container rounded-[32px] p-6 flex flex-col justify-between h-auto gap-4">
+<div class="flex justify-between items-start">
+<span class="font-label text-xs uppercase font-bold text-on-secondary-container">Performance Analysis</span>
+<span class="material-symbols-outlined text-on-secondary-container" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<div class="flex flex-wrap gap-6 items-end">
+<div class="flex items-baseline gap-2">
+<span class="font-headline text-6xl font-bold text-on-secondary-container">88</span>
+<span class="font-headline text-2xl text-on-secondary-container/60">%</span>
+<p class="font-label text-[10px] uppercase font-bold text-on-secondary-container/80 -mt-1">Accuracy</p>
+</div>
+<div class="flex items-baseline gap-2 border-l border-on-secondary-container/20 pl-6">
+<span class="font-headline text-4xl font-bold text-on-secondary-container">74</span>
+<span class="font-headline text-xl text-on-secondary-container/60">%</span>
+<p class="font-label text-[10px] uppercase font-bold text-on-secondary-container/80 -mt-1">Rhythm Match</p>
+</div>
+</div>
+</div>
+<!-- Rhythm & Stretch Timeline Analysis -->
+<div class="bg-surface-container-highest rounded-[32px] p-6 space-y-5">
+<div class="flex justify-between items-center">
+<span class="font-label text-xs uppercase font-bold text-outline">Rhythm &amp; Stretch Timeline</span>
+<span class="text-[10px] bg-error-container text-on-error-container px-2 py-0.5 rounded font-bold">TIMING MISMATCH</span>
+</div>
+<div class="space-y-6">
+<div class="relative h-12 w-full bg-outline-variant/10 rounded-xl overflow-hidden">
+<!-- Master Mu'adhin Rhythm -->
+<div class="absolute inset-0 flex items-center px-4">
+<div class="flex items-center gap-1 w-full h-full opacity-30">
+<div class="h-1/3 w-4 bg-primary/40 rounded-sm"></div>
+<div class="h-1/3 w-8 bg-primary/40 rounded-sm"></div>
+<div class="h-2/3 w-20 bg-primary/60 rounded-sm"></div> <!-- Long Madd -->
+<div class="h-1/3 w-6 bg-primary/40 rounded-sm"></div>
+</div>
+</div>
+<!-- Comparison Waves -->
+<div class="absolute inset-0 flex flex-col justify-center px-4 gap-1.5">
+<!-- Master Line -->
+<div class="flex items-center gap-1">
+<span class="text-[8px] font-bold text-outline w-12 shrink-0">MASTER</span>
+<div class="flex-1 flex gap-1 h-2">
+<div class="h-full w-[10%] bg-primary/80 rounded-full"></div>
+<div class="h-full w-[15%] bg-primary/80 rounded-full"></div>
+<div class="h-full w-[45%] bg-primary rounded-full relative">
+<span class="absolute -top-3 left-1/2 -translate-x-1/2 text-[7px] text-primary/70 font-black">MADD</span>
+</div>
+<div class="h-full w-[10%] bg-primary/80 rounded-full"></div>
+</div>
+</div>
+<!-- Your Line -->
+<div class="flex items-center gap-1">
+<span class="text-[8px] font-bold text-error w-12 shrink-0">YOU</span>
+<div class="flex-1 flex gap-1 h-2">
+<div class="h-full w-[10%] bg-primary/60 rounded-full"></div>
+<div class="h-full w-[18%] bg-primary/60 rounded-full"></div>
+<div class="h-full w-[25%] bg-error rounded-full relative">
+<!-- Highlight too short area -->
+<div class="absolute left-full h-full w-[20%] border-t border-b border-r border-error/40 border-dashed ml-1"></div>
+<span class="absolute -bottom-3.5 left-0 text-[7px] text-error font-bold whitespace-nowrap">TOO SHORT (-1.6s)</span>
+</div>
+<div class="h-full w-[10%] bg-primary/60 rounded-full"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="flex justify-between items-center px-1">
+<div class="flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<span class="text-[9px] font-bold text-outline uppercase tracking-tight">Flow Perfect</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-error"></div>
+<span class="text-[9px] font-bold text-error uppercase tracking-tight">Stretch More</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Corrected Highlighting -->
+<section class="bg-white rounded-[32px] p-8 border border-outline-variant/20 space-y-4">
+<h4 class="font-label text-xs uppercase font-bold text-outline tracking-widest">Correction Highlight</h4><div class="flex justify-end -mt-6 mb-4">
+<div class="inline-flex p-1 bg-surface-container-low rounded-full border border-outline-variant/10 shadow-sm">
+<button class="correction-toggle-btn px-4 py-1.5 rounded-full text-[10px] font-bold tracking-widest uppercase transition-all duration-300 bg-primary text-white" onclick="toggleCorrection('arabic', this)">
+      Arabic
+    </button>
+<button class="correction-toggle-btn px-4 py-1.5 rounded-full text-[10px] font-bold tracking-widest uppercase transition-all duration-300 text-outline hover:text-primary" onclick="toggleCorrection('english', this)">
+      English
+    </button>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-4 text-2xl md:text-3xl" dir="rtl"><div class="flex flex-wrap items-center gap-4 text-2xl md:text-3xl w-full" dir="rtl" id="correction-arabic">
+<span class="text-primary font-headline">حَيَّ</span>
+<span class="text-primary font-headline">عَلَى</span>
+<span class="text-error font-headline border-b-4 border-error/20 pb-1 px-1 rounded">الصَّلَاةِ</span>
+<span class="material-symbols-outlined text-primary text-xl" data-icon="arrow_forward">arrow_forward</span>
+<span class="text-primary font-headline font-black bg-primary-container/10 px-3 py-1 rounded-xl">الصَّلَااااةِ</span>
+</div>
+<div class="hidden flex flex-wrap items-center gap-4 text-xl md:text-2xl w-full" id="correction-english">
+<span class="text-primary font-body font-medium">Hayya</span>
+<span class="text-primary font-body font-medium">'alas-</span>
+<span class="text-error font-body font-bold border-b-4 border-error/20 pb-1 px-1 rounded">salah</span>
+<span class="material-symbols-outlined text-primary text-xl rotate-180" data-icon="arrow_forward">arrow_forward</span>
+<span class="text-primary font-body font-black bg-primary-container/10 px-3 py-1 rounded-xl tracking-widest">salaaaah</span>
+</div></div>
+<p class="text-sm text-outline font-medium italic">Stretch the 'Alif' longer for the authentic RAST resonance.</p>
+</section>
+<!-- Footer Actions -->
+<section class="flex flex-col md:flex-row gap-4 pt-4 pb-12">
+<button class="flex-1 bg-surface-container-high text-primary font-bold py-5 rounded-full flex items-center justify-center gap-2 hover:bg-surface-variant transition-colors duration-300">
+<span class="material-symbols-outlined" data-icon="refresh">refresh</span>
+                Try Again
+            </button>
+<button class="flex-[2] bg-primary text-white font-bold py-5 rounded-full flex items-center justify-center gap-2 shadow-xl hover:shadow-2xl transition-all active:scale-[0.98]">
+                Next Line: Hayya 'alal-falah
+                <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-[#f9f9f7]/80 dark:bg-zinc-950/80 backdrop-blur-xl">
+<a class="flex flex-col items-center justify-center text-[#72796e] p-2 hover:text-[#154212] transition-all duration-500" href="#">
+<span class="material-symbols-outlined" data-icon="subscriptions">subscriptions</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[11px] font-medium tracking-wide uppercase mt-1">Library</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#154212] text-white rounded-full p-3 mb-2 scale-110 shadow-lg transition-all duration-500" href="#">
+<span class="material-symbols-outlined" data-icon="mic_none" style="font-variation-settings: 'FILL' 1;">mic_none</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium tracking-wide uppercase mt-0.5">Practice</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#72796e] p-2 hover:text-[#154212] transition-all duration-500" href="#">
+<span class="material-symbols-outlined" data-icon="auto_graph">auto_graph</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[11px] font-medium tracking-wide uppercase mt-1">Progress</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#72796e] p-2 hover:text-[#154212] transition-all duration-500" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[11px] font-medium tracking-wide uppercase mt-1">Settings</span>
+</a>
+</nav>
+</body></html>

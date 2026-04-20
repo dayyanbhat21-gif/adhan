@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-container": "#ffc641",
+                    "on-primary": "#ffffff",
+                    "primary": "#154212",
+                    "outline-variant": "#c2c9bb",
+                    "inverse-surface": "#2f3130",
+                    "secondary-fixed-dim": "#f6be39",
+                    "background": "#f9f9f7",
+                    "on-primary-container": "#9dd090",
+                    "on-tertiary-fixed": "#221b03",
+                    "surface-container-highest": "#e2e3e1",
+                    "on-tertiary": "#ffffff",
+                    "secondary-fixed": "#ffdfa0",
+                    "on-tertiary-fixed-variant": "#4f4629",
+                    "tertiary-fixed": "#f0e2ba",
+                    "surface-variant": "#e2e3e1",
+                    "on-secondary-fixed": "#261a00",
+                    "on-primary-fixed": "#002201",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-on-surface": "#f1f1ef",
+                    "on-surface-variant": "#42493e",
+                    "surface-bright": "#f9f9f7",
+                    "surface": "#f9f9f7",
+                    "on-error": "#ffffff",
+                    "surface-container-high": "#e8e8e6",
+                    "secondary": "#795900",
+                    "primary-fixed-dim": "#a1d494",
+                    "tertiary-fixed-dim": "#d4c69f",
+                    "on-background": "#1a1c1b",
+                    "error": "#ba1a1a",
+                    "tertiary-container": "#b7aa86",
+                    "on-secondary-fixed-variant": "#5c4300",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-container": "#483f22",
+                    "primary-fixed": "#bcf0ae",
+                    "error-container": "#ffdad6",
+                    "surface-container-low": "#f4f4f2",
+                    "surface-dim": "#dadad8",
+                    "on-surface": "#1a1c1b",
+                    "on-secondary-container": "#715300",
+                    "on-primary-fixed-variant": "#23501e",
+                    "primary-container": "#2d5a27",
+                    "inverse-primary": "#a1d494",
+                    "surface-tint": "#3b6934",
+                    "outline": "#72796e",
+                    "tertiary": "#685e3e",
+                    "on-error-container": "#93000a",
+                    "surface-container": "#eeeeec"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface">
+<!-- TopAppBar Component -->
+<header class="w-full top-0 sticky z-40 bg-gradient-to-b from-[#f4f4f2] to-[#f9f9f7] flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<button class="hover:opacity-80 transition-opacity text-[#154212] dark:text-emerald-500">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="text-2xl font-serif text-[#154212] dark:text-emerald-400 tracking-tighter font-noto-serif italic tracking-tight">Digital Sanctuary</h1>
+</div>
+<div class="flex items-center">
+<img alt="User profile avatar" class="w-10 h-10 rounded-full object-cover border-2 border-primary-container" data-alt="professional headshot of a middle-eastern man with a kind expression and neat beard, soft studio lighting, neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxRHQQHAmsDVupgkZtnUFH99KJcf9BYMOcsOyWHna-QILofOBpE_idGKOdmdmCEcTr_ZhjaqouihFZ0IxyJJ4POOw048ecbj3BG7dRyct1UqceEr_EH_Ok4PYaj1hbSaNaERbT3j-W2LI4_8rYsl75qNCkZfs-HgTGTAIfxjh_QCfG77OJ8B3vPhTrF7EIC4oFb6Om7GLBJ_NKZnSe48KbIF04UY0MvE5KPW0KxcA20aSGPHERrxFwmYyf8NAuUZ73z3U5M86KBeQ"/>
+</div>
+</header>
+<main class="max-w-5xl mx-auto px-6 pt-8 pb-32">
+<!-- Profile Header Section -->
+<section class="flex flex-col md:flex-row items-center md:items-end gap-8 mb-16">
+<div class="relative">
+<div class="w-32 h-32 rounded-full overflow-hidden border-4 border-surface-container-lowest shadow-sm">
+<img alt="Abdullah" class="w-full h-full object-cover" data-alt="close-up portrait of a man with dark hair and beard, wearing a cream linen shirt, soft morning light hitting his face" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWweHd8nbksMqSquW7UWUKPbVWn7RlhGIlyt5ZO2cdUaajEpBw1HIAvPZlFV5eV1bsJQw3uhaYR0B6mSPHir5IU5cXq8Oba-XNkZB-BtdpoRL0zwmh5ODySYWSbStMSHr5a8Gq9c6RvM5FoUsSUmpo3mvms-RsL-cV7TCou4bdPUmqISYO9lb_vfn-iuM9aloU8ONrEB8iowgxR-yqo1G0A4Iw9G1QO4Ubuj7JXToxn_gyk1O4PSHmHjD2AZp5GqWAXCgJuZi3XXU"/>
+</div>
+<div class="absolute -bottom-2 -right-2 bg-secondary-fixed text-on-secondary-fixed px-3 py-1 rounded-full text-[10px] font-bold tracking-widest uppercase shadow-sm">
+                    Premium
+                </div>
+</div>
+<div class="text-center md:text-left flex-1">
+<span class="font-label text-[10px] uppercase tracking-[0.15rem] text-on-surface-variant opacity-60">Member since 2023</span>
+<h2 class="font-headline text-5xl font-bold text-primary tracking-tight mt-1">Abdullah</h2>
+<p class="text-on-surface-variant font-medium mt-2">Sanctuary Member • Istanbul, TR</p>
+</div>
+<!-- Stats Bento -->
+<div class="grid grid-cols-2 gap-4 w-full md:w-auto">
+<div class="bg-surface-container-lowest p-6 rounded-[2rem] flex flex-col items-center justify-center min-w-[120px]">
+<span class="font-headline text-3xl font-bold text-primary">12</span>
+<span class="font-label text-[10px] uppercase tracking-wider text-on-surface-variant mt-1">Uploads</span>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-[2rem] flex flex-col items-center justify-center min-w-[120px]">
+<span class="font-headline text-3xl font-bold text-secondary">48</span>
+<span class="font-label text-[10px] uppercase tracking-wider text-on-surface-variant mt-1">Favorites</span>
+</div>
+</div>
+</section>
+<!-- Content Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- My Uploads & Saved (Large Column) -->
+<div class="lg:col-span-8 space-y-12">
+<!-- My Uploads Asymmetric List -->
+<div>
+<div class="flex justify-between items-end mb-6">
+<h3 class="font-headline text-3xl italic text-primary">My Uploads</h3>
+<button class="text-secondary font-semibold text-sm hover:underline transition-all">View All</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Upload Card 1 -->
+<div class="group bg-surface-container-low rounded-[2.5rem] p-6 hover:bg-surface-container-lowest transition-all duration-300">
+<div class="flex justify-between items-start mb-12">
+<div class="bg-primary text-white p-3 rounded-full group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">mic</span>
+</div>
+<span class="text-xs font-label text-on-surface-variant opacity-50">OCT 24, 2023</span>
+</div>
+<h4 class="font-headline text-xl font-bold mb-1">Fajr Adhan</h4>
+<p class="text-sm text-on-surface-variant">Blue Mosque style • 4:12</p>
+</div>
+<!-- Upload Card 2 -->
+<div class="group bg-surface-container-low rounded-[2.5rem] p-6 hover:bg-surface-container-lowest transition-all duration-300 md:translate-y-8">
+<div class="flex justify-between items-start mb-12">
+<div class="bg-secondary text-white p-3 rounded-full group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">mic</span>
+</div>
+<span class="text-xs font-label text-on-surface-variant opacity-50">SEP 12, 2023</span>
+</div>
+<h4 class="font-headline text-xl font-bold mb-1">Maghrib Call</h4>
+<p class="text-sm text-on-surface-variant">Medina melodic • 3:45</p>
+</div>
+</div>
+</div>
+<!-- Saved Adhans Vertical Flow -->
+<div class="pt-12">
+<h3 class="font-headline text-3xl italic text-primary mb-6">Saved Adhans</h3>
+<div class="space-y-4">
+<div class="flex items-center p-4 bg-surface-container-lowest rounded-2xl hover:shadow-sm transition-shadow">
+<div class="w-12 h-12 bg-secondary-fixed rounded-xl flex items-center justify-center text-on-secondary-fixed mr-4">
+<span class="material-symbols-outlined">play_arrow</span>
+</div>
+<div class="flex-1">
+<h5 class="font-bold text-on-surface">Evening Adhan - Al-Haram</h5>
+<p class="text-xs text-on-surface-variant">Sheikh Abdul Rahman Al-Sudais</p>
+</div>
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+<div class="flex items-center p-4 bg-surface-container-lowest rounded-2xl hover:shadow-sm transition-shadow">
+<div class="w-12 h-12 bg-secondary-fixed rounded-xl flex items-center justify-center text-on-secondary-fixed mr-4">
+<span class="material-symbols-outlined">play_arrow</span>
+</div>
+<div class="flex-1">
+<h5 class="font-bold text-on-surface">Dawn Call - Selimiye Mosque</h5>
+<p class="text-xs text-on-surface-variant">Classic Ottoman Tradition</p>
+</div>
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Settings Sidebar (Small Column) -->
+<aside class="lg:col-span-4 space-y-8">
+<div class="bg-surface-container-high rounded-[3rem] p-8">
+<h3 class="font-headline text-2xl font-bold text-primary mb-8">App Settings</h3>
+<div class="space-y-8">
+<!-- Notifications -->
+<div>
+<p class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant mb-4 opacity-70">Notifications</p>
+<div class="flex items-center justify-between py-2">
+<span class="text-sm font-medium">Prayer Time Alerts</span>
+<div class="w-10 h-5 bg-primary rounded-full relative">
+<div class="w-4 h-4 bg-white rounded-full absolute right-0.5 top-0.5"></div>
+</div>
+</div>
+<div class="flex items-center justify-between py-2">
+<span class="text-sm font-medium">Community Updates</span>
+<div class="w-10 h-5 bg-outline-variant/30 rounded-full relative">
+<div class="w-4 h-4 bg-white rounded-full absolute left-0.5 top-0.5"></div>
+</div>
+</div>
+</div>
+<!-- Theme -->
+<div>
+<p class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant mb-4 opacity-70">Visual Appearance</p>
+<div class="flex gap-2">
+<button class="flex-1 py-3 px-4 rounded-xl bg-surface-container-lowest border-2 border-primary text-primary font-bold text-xs flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">light_mode</span> Light
+                                </button>
+<button class="flex-1 py-3 px-4 rounded-xl bg-surface-container-highest text-on-surface-variant font-bold text-xs flex items-center justify-center gap-2 opacity-60">
+<span class="material-symbols-outlined text-sm">dark_mode</span> Dark
+                                </button>
+</div>
+</div>
+<!-- Subscription -->
+<div class="pt-4">
+<div class="bg-gradient-to-br from-primary to-primary-container p-6 rounded-3xl text-white">
+<h4 class="font-headline text-lg italic mb-1">Premium Sanctuary</h4>
+<p class="text-[11px] opacity-80 mb-4 leading-relaxed">Access worldwide high-fidelity recordings and custom notification tones.</p>
+<button class="w-full bg-secondary-fixed text-on-secondary-fixed py-3 rounded-2xl font-bold text-xs tracking-wider uppercase">Manage Plan</button>
+</div>
+</div>
+<!-- Logout -->
+<div class="pt-4">
+<button class="w-full py-4 rounded-2xl text-error font-bold text-sm flex items-center justify-center gap-2 hover:bg-error/5 transition-colors">
+<span class="material-symbols-outlined">logout</span> Sign Out
+                            </button>
+</div>
+</div>
+</div>
+<!-- Subtle Decorative Pattern -->
+<div class="h-40 w-full opacity-10 flex items-center justify-center pointer-events-none">
+<svg class="h-full w-full stroke-primary fill-none" viewbox="0 0 100 100">
+<circle cx="50" cy="50" r="45" stroke-dasharray="1 10"></circle>
+<circle cx="50" cy="50" r="35" stroke-dasharray="5 5"></circle>
+<path d="M50 5 L50 95 M5 50 L95 50 M18 18 L82 82 M18 82 L82 18" stroke-width="0.5"></path>
+</svg>
+</div>
+</aside>
+</div>
+</main>
+<!-- BottomNavBar Component -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-2 bg-[#f9f9f7]/80 backdrop-blur-xl z-50 rounded-t-[32px] border-t border-[#c2c9bb]/20 shadow-[0_-8px_32px_rgba(26,28,27,0.04)]">
+<a class="flex flex-col items-center justify-center text-stone-500 p-2 hover:text-[#795900] transition-colors" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-plus-jakarta text-[10px] uppercase tracking-[0.05rem] mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 p-2 hover:text-[#795900] transition-colors" href="#">
+<span class="material-symbols-outlined">play_circle</span>
+<span class="font-plus-jakarta text-[10px] uppercase tracking-[0.05rem] mt-1">Listen</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 p-2 hover:text-[#795900] transition-colors" href="#">
+<span class="material-symbols-outlined">mic</span>
+<span class="font-plus-jakarta text-[10px] uppercase tracking-[0.05rem] mt-1">Upload</span>
+</a>
+<!-- ACTIVE TAB: Profile -->
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#154212] to-[#2d5a27] text-white rounded-full p-3 scale-110 -translate-y-2 transition-all shadow-lg" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-plus-jakarta text-[10px] uppercase tracking-[0.05rem] mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

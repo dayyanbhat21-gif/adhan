@@ -1,0 +1,14 @@
+# Query to list latest adhans
+query ListAdhans @auth(level: PUBLIC) {
+  adhans(orderBy: [{ createdAt: DESC }], limit: 10) {
+    id
+    title
+    reciterName
+    location
+    audioUrl
+    fileName
+    contentType
+    maqam
+    createdAt
+  }
+}

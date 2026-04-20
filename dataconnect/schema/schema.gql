@@ -1,0 +1,17 @@
+# Schema definition for PostgreSQL via Firebase Data Connect
+
+type Adhan @table {
+  # Auto-generated UUID for each adhan record
+  id: UUID! @default(expr: "uuidV4()")
+  
+  title: String!
+  reciterName: String!
+  location: String!
+  audioUrl: String!
+  fileName: String!
+  contentType: String!
+  maqam: String
+  
+  # Automatically set to the current timestamp on insert
+  createdAt: Date! @default(expr: "request.time")
+}

@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Digital Sanctuary - Adhan Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-container": "#ffc641",
+                        "on-primary": "#ffffff",
+                        "primary": "#154212",
+                        "outline-variant": "#c2c9bb",
+                        "inverse-surface": "#2f3130",
+                        "secondary-fixed-dim": "#f6be39",
+                        "background": "#f9f9f7",
+                        "on-primary-container": "#9dd090",
+                        "on-tertiary-fixed": "#221b03",
+                        "surface-container-highest": "#e2e3e1",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed": "#ffdfa0",
+                        "on-tertiary-fixed-variant": "#4f4629",
+                        "tertiary-fixed": "#f0e2ba",
+                        "surface-variant": "#e2e3e1",
+                        "on-secondary-fixed": "#261a00",
+                        "on-primary-fixed": "#002201",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-on-surface": "#f1f1ef",
+                        "on-surface-variant": "#42493e",
+                        "surface-bright": "#f9f9f7",
+                        "surface": "#f9f9f7",
+                        "on-error": "#ffffff",
+                        "surface-container-high": "#e8e8e6",
+                        "secondary": "#795900",
+                        "primary-fixed-dim": "#a1d494",
+                        "tertiary-fixed-dim": "#d4c69f",
+                        "on-background": "#1a1c1b",
+                        "error": "#ba1a1a",
+                        "tertiary-container": "#b7aa86",
+                        "on-secondary-fixed-variant": "#5c4300",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-container": "#483f22",
+                        "primary-fixed": "#bcf0ae",
+                        "error-container": "#ffdad6",
+                        "surface-container-low": "#f4f4f2",
+                        "surface-dim": "#dadad8",
+                        "on-surface": "#1a1c1b",
+                        "on-secondary-container": "#715300",
+                        "on-primary-fixed-variant": "#23501e",
+                        "primary-container": "#2d5a27",
+                        "inverse-primary": "#a1d494",
+                        "surface-tint": "#3b6934",
+                        "outline": "#72796e",
+                        "tertiary": "#685e3e",
+                        "on-error-container": "#93000a",
+                        "surface-container": "#eeeeec"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Plus Jakarta Sans"],
+                        "label": ["Plus Jakarta Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .pattern-bg {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0l2.598 15h15l-12.106 9.106L35.196 45 30 35.894 24.804 45l-.292-20.894L12.402 15h15L30 0z' fill='%23c2c9bb' fill-opacity='0.08' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky z-50 bg-gradient-to-b from-[#f4f4f2] to-[#f9f9f7] flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary cursor-pointer hover:opacity-80 transition-opacity">menu</span>
+<h1 class="text-2xl font-headline italic tracking-tighter text-primary dark:text-emerald-400">Digital Sanctuary</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex items-center gap-2 px-3 py-1.5 bg-primary/5 hover:bg-primary/10 text-primary rounded-full transition-colors mr-2 group">
+<span class="material-symbols-outlined text-xl group-hover:scale-110 transition-transform">cloud_upload</span>
+<span class="font-label text-xs font-bold uppercase tracking-wider hidden sm:inline">Upload</span>
+</button><div class="w-10 h-10 rounded-full bg-surface-container-highest overflow-hidden border-2 border-outline-variant/20">
+<img class="w-full h-full object-cover" data-alt="close-up portrait of a serene man with a short beard in a minimalist neutral setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsCmUt1P7gLLgPYLBxLa36xIV8-O4ksihX4dpL8sOEX7rSkXuEv6wMvgjOlXmbhRMO8-MiHiSYei-PyLZYpWY6U9Sr-riE2qggKSzw244sRvAHKOc4TWmy6Rwf059IJ4tcagbj3v5S2aXYbpkpV-ootcS8B8_7ZG5ckoguhDmp2p0uaziJBnn7XGLeV9ehAXLu1F3ccMkwF_GAYBP6y1keHZ2yx50VZSrmd3tGwOKq7aUVcf1lUdr9-tPhbrvKpeS-dkJ7vaF0-zo"/>
+</div>
+</div>
+</header>
+<main class="pb-32 pattern-bg min-h-screen">
+<!-- Hero Section -->
+<section class="px-6 pt-8 pb-12">
+<div class="max-w-4xl mx-auto">
+<p class="font-label text-[10px] uppercase tracking-[0.15rem] text-secondary mb-4">Daily Selection</p>
+<h2 class="font-headline text-5xl md:text-6xl text-primary leading-tight mb-8">Sacred Stillness in <br/>Every Breath.</h2>
+<!-- Search Bar -->
+<div class="relative max-w-2xl group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="w-full bg-surface-container-highest/50 backdrop-blur-md border-b-2 border-outline/20 focus:border-primary focus:ring-0 py-5 pl-14 pr-6 rounded-t-2xl transition-all font-body text-on-surface placeholder:text-outline-variant" placeholder="Search by Mu'adhin or Masjid..." type="text"/>
+</div><div class="mt-8 p-6 bg-primary-container/10 border border-primary/10 rounded-3xl flex flex-col sm:flex-row items-center justify-between gap-6 overflow-hidden relative group cursor-pointer hover:border-primary/30 transition-all">
+<div class="flex items-center gap-4 relative z-10">
+<div class="w-14 h-14 bg-primary text-on-primary rounded-2xl flex items-center justify-center shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-3xl">mic</span>
+</div>
+<div>
+<h4 class="font-headline text-xl text-primary">Share your voice</h4>
+<p class="text-sm text-on-surface-variant">Upload an Adhan recording to the sanctuary.</p>
+</div>
+</div>
+<button class="px-6 py-3 bg-primary text-on-primary rounded-xl font-label text-sm font-bold uppercase tracking-widest hover:shadow-lg hover:shadow-primary/20 transition-all relative z-10">
+    Record or Upload
+  </button>
+<span class="material-symbols-outlined absolute -right-4 -bottom-4 text-primary/5 text-9xl pointer-events-none select-none">music_note</span>
+</div>
+</div>
+</section>
+<!-- Category Filters -->
+<section class="px-6 mb-12">
+<div class="max-w-4xl mx-auto flex gap-3 overflow-x-auto pb-4 no-scrollbar">
+<button class="px-6 py-3 bg-primary text-on-primary rounded-full font-label text-sm whitespace-nowrap shadow-lg shadow-primary/10">All Recordings</button>
+<button class="px-6 py-3 bg-surface-container-lowest text-on-surface border border-outline-variant/20 hover:border-primary/40 rounded-full font-label text-sm whitespace-nowrap transition-colors">Makkah</button>
+<button class="px-6 py-3 bg-surface-container-lowest text-on-surface border border-outline-variant/20 hover:border-primary/40 rounded-full font-label text-sm whitespace-nowrap transition-colors">Madinah</button>
+<button class="px-6 py-3 bg-surface-container-lowest text-on-surface border border-outline-variant/20 hover:border-primary/40 rounded-full font-label text-sm whitespace-nowrap transition-colors">Modern Styles</button>
+<button class="px-6 py-3 bg-surface-container-lowest text-on-surface border border-outline-variant/20 hover:border-primary/40 rounded-full font-label text-sm whitespace-nowrap transition-colors">Ottoman Heritage</button>
+</div>
+</section>
+<!-- Featured Bento Grid -->
+<section class="px-6 mb-16">
+<div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Large Featured Card -->
+<div class="md:col-span-2 relative aspect-[16/10] rounded-[32px] overflow-hidden group">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="dramatic wide shot of the Great Mosque of Mecca at twilight with soft golden lighting reflecting on the marble" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdpvlosgC4cRr2obzWE8GKDj7ktdojZdha219jc0yewSUMFDxpGX3GqadhNiAaNu_5RVuGtFHFj1mruUJC0Eh9seD2VBuQH44T6Mbab_AOZemHULsZVDoNC8vMdP8nWoUqNAF1X5wWZDs6fn4qIduu8StTD8A0W962-hxFX9W_Wc7-ezGxWNNfmRNhZeB33tnfeJwUstyzUDo2i17Wl7vIjYx2ood3Fpv2mpPl_fP1s6kS5TbtXUTAwkfn4ANA2CsFz-GcqHLLGxU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full flex justify-between items-end">
+<div>
+<span class="inline-block px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] font-bold rounded-full mb-3 uppercase tracking-wider">Most Listened</span>
+<h3 class="font-headline text-3xl text-white mb-1">Sheikh Ali Ahmed Mulla</h3>
+<p class="text-white/80 font-body text-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">location_on</span> Masjid al-Haram, Makkah
+                            </p>
+</div>
+<button class="w-16 h-16 bg-white text-primary rounded-full flex items-center justify-center shadow-2xl hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+</div>
+<!-- Secondary Featured Card -->
+<div class="bg-secondary-container rounded-[32px] p-8 flex flex-col justify-between relative overflow-hidden">
+<div class="relative z-10">
+<h4 class="font-headline text-2xl text-on-secondary-container mb-2">Morning Adhan</h4>
+<p class="text-on-secondary-container/70 text-sm mb-6">A serene start to the day from the Blue Mosque, Istanbul.</p>
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full overflow-hidden border-2 border-on-secondary-container/20">
+<img class="w-full h-full object-cover" data-alt="portrait of an older turkish man with wise eyes and a traditional cap in soft natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDT7qmUWcp6hATujkFYr9K-dmDbVr14txgERvy4p2jeYgSVBpVKMuNVhFgjgdoxOwN2hsg8ZtHxjhTFBXwIYKwBjswndeLh9wqVP-K_Xwi2EyZQupmL9qa5BaBUGdqhfkkUiZhdBouTFCVHUKMbfcejxWHpFODsM7nfyY-5lOiDzFGdHQYmOeQ5DJgwOqgrHtE0PWB9P07Zvjs2abO29kI4t-ccyb-fBYBsZvKypaxkWoiWq5hlSm50lxSNz4bc7FOd-1rTWxj5Nlk"/>
+</div>
+<div>
+<p class="font-bold text-on-secondary-container">Yusuf Ayhan</p>
+<p class="text-xs text-on-secondary-container/60">Saba Maqam</p>
+</div>
+</div>
+</div>
+<button class="mt-8 py-4 px-6 bg-on-secondary-container text-white rounded-2xl flex items-center justify-center gap-2 font-bold hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined">play_circle</span>
+                        Listen Now
+                    </button>
+<!-- Subtle pattern overlay -->
+<div class="absolute -bottom-10 -right-10 opacity-10">
+<span class="material-symbols-outlined text-[160px]">mosque</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Recordings Feed -->
+<section class="px-6 mb-20">
+<div class="max-w-4xl mx-auto">
+<div class="flex justify-between items-center mb-8">
+<h3 class="font-headline text-2xl text-primary">Discover Voices</h3>
+<button class="text-sm font-label text-secondary flex items-center gap-1 hover:underline">View All <span class="material-symbols-outlined text-sm">arrow_forward</span></button>
+</div>
+<div class="space-y-4">
+<!-- Feed Item 1 -->
+<div class="flex items-center p-4 bg-surface-container-lowest rounded-3xl hover:bg-white hover:shadow-xl transition-all duration-300 group">
+<div class="w-16 h-16 rounded-2xl overflow-hidden mr-4">
+<img class="w-full h-full object-cover" data-alt="architectural detail of a minaret against a clear blue sky in morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPaTThWIXwz92kEABJXsft87klouxDOdaYz9tyku7gVI3jI0PZ-hZR46iWOelI9_cuBVz7U_7J7_8Rk4cZKmDL9w81ryF5uY7eY90BJVpOOMt0T2UJWzPekOWMD2TwO7q_0lmKEflVHx55vuXyxnS5Sv1iEZigF9mdrUsfDLPI1JfI1XO9-goMXLy7iZ3LfGQRKXIDKgEpwFojdYH0DUoRwk7spf8xKFJA2ZQhsBE8RWDUQbkfeuQEftEnaCkO-XGU1huJrp87zKw"/>
+</div>
+<div class="flex-grow">
+<h4 class="font-bold text-primary">Sheikh Muhammad Khalil Al-Husary</h4>
+<p class="text-xs text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">location_on</span> Al-Azhar, Cairo
+                            </p>
+</div>
+<div class="text-right mr-6">
+<p class="text-[10px] font-label text-outline uppercase tracking-wider">Duration</p>
+<p class="text-sm font-bold text-primary">4:12</p>
+</div>
+<button class="w-12 h-12 bg-surface-container-low text-primary rounded-full flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-all">
+<span class="material-symbols-outlined">play_arrow</span>
+</button>
+</div>
+<!-- Feed Item 2 -->
+<div class="flex items-center p-4 bg-surface-container-lowest rounded-3xl hover:bg-white hover:shadow-xl transition-all duration-300 group">
+<div class="w-16 h-16 rounded-2xl overflow-hidden mr-4">
+<img class="w-full h-full object-cover" data-alt="intricate geometric tile work from an ancient mosque in samarkand with vibrant blues and gold" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBo15hhMlY7mAHP6E6oYVan45Z8dMcs6B9K-Dc76dcb7KQl80yBfPvglGQy9aw-8E1yxHdvU6mfg8PUBX7JfneFmsKLO5yYYTyLSHyHVsTIUaEr93GdePZDINOCe764am9EXnG9-be8u7w7XAwxkdsKzDZZL7qvSXd0E3F4Y9nG_AVY_CBeK4BVYOl2ikmtFBVQxDg7X-mHASAop8yCfQ1kJQeauTOAdI3ETUboIFQqkQPGoanm8vN_hFnAN_qSca3oEow3M-GTdXw"/>
+</div>
+<div class="flex-grow">
+<h4 class="font-bold text-primary">Mu'adhin Abdul Aziz</h4>
+<p class="text-xs text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">location_on</span> Prophet's Mosque, Madinah
+                            </p>
+</div>
+<div class="text-right mr-6">
+<p class="text-[10px] font-label text-outline uppercase tracking-wider">Duration</p>
+<p class="text-sm font-bold text-primary">3:45</p>
+</div>
+<button class="w-12 h-12 bg-surface-container-low text-primary rounded-full flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-all">
+<span class="material-symbols-outlined">play_arrow</span>
+</button>
+</div>
+<!-- Feed Item 3 -->
+<div class="flex items-center p-4 bg-surface-container-lowest rounded-3xl hover:bg-white hover:shadow-xl transition-all duration-300 group">
+<div class="w-16 h-16 rounded-2xl overflow-hidden mr-4">
+<img class="w-full h-full object-cover" data-alt="interior of a modern minimalist mosque with soft sunlight streaming through geometric windows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABdtiaw0Fk-oR1_6bqeaVSFC2FSj06wRZyr5dqlD1OdlugNy44NIeoEkB9RkpnG0ytQnAKcDeEyaxB2P22Ss3tS15qBCEQwi6jPiEqKF0LxskKU96rR3vifmYA6tPVW8vVQFLk45r1vROslRCXrrouQAJaCZy_RTdu8ggjX9MzWVKbsVsdaiYrsW0gtV86BdsSG7uPRM2MapS6jXc0lkCPfkMOfMj8jb-a7ALpvpUA6HgXS2yYOLhUZEAUuf9tPR5xvltslUNN4SI"/>
+</div>
+<div class="flex-grow">
+<h4 class="font-bold text-primary">Hafiz Idris Ahmed</h4>
+<p class="text-xs text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">location_on</span> East London Mosque, UK
+                            </p>
+</div>
+<div class="text-right mr-6">
+<p class="text-[10px] font-label text-outline uppercase tracking-wider">Duration</p>
+<p class="text-sm font-bold text-primary">5:20</p>
+</div>
+<button class="w-12 h-12 bg-surface-container-low text-primary rounded-full flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-all">
+<span class="material-symbols-outlined">play_arrow</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-2 bg-[#f9f9f7]/80 dark:bg-stone-900/80 backdrop-blur-xl z-50 rounded-t-[32px] border-t border-[#c2c9bb]/20 shadow-[0_-8px_32px_rgba(26,28,27,0.04)]">
+<div class="flex flex-col items-center justify-center bg-gradient-to-br from-[#154212] to-[#2d5a27] text-white rounded-full p-3 scale-110 -translate-y-2 transition-all cursor-pointer">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label text-[10px] uppercase tracking-[0.05rem]">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 p-2 hover:text-[#795900] transition-colors cursor-pointer">
+<span class="material-symbols-outlined">play_circle</span>
+<span class="font-label text-[10px] uppercase tracking-[0.05rem]">Listen</span>
+</div>
+<div class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 p-2 hover:text-[#795900] transition-colors cursor-pointer">
+<span class="material-symbols-outlined">mic</span>
+<span class="font-label text-[10px] uppercase tracking-[0.05rem]">Upload</span>
+</div>
+<div class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 p-2 hover:text-[#795900] transition-colors cursor-pointer">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label text-[10px] uppercase tracking-[0.05rem]">Profile</span>
+</div>
+</nav>
+</body></html>

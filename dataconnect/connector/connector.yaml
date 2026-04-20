@@ -1,0 +1,8 @@
+connectorId: "default"
+generate:
+  javascriptSdk:
+    # Generates a strongly typed JS SDK in this path
+    outputDir: "../../src/generated"
+    # Will point to the root package.json to declare its dependency
+    packageJsonDir: "../../"
+    package: "@firebasegen/default-connector"

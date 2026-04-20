@@ -1,0 +1,11 @@
+specVersion: "v1alpha"
+serviceId: "adhanly-48d2c-service"
+location: "us-east4"
+schema:
+  source: "./schema"
+  datasource:
+    postgresql:
+      database: "adhanly"
+      cloudSql:
+        instanceId: "adhanly-48d2c-instance"
+connectorDirs: ["./connector"]
